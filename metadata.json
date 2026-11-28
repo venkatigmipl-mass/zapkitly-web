@@ -1,0 +1,6 @@
+{
+  "name": "ZapKitly",
+  "description": "Enterprise-grade, client-side utility suite for e-commerce profit margins, US 1099 freelance taxes, POD 300 DPI checks, bank statement CSV conversion, and JSON validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://zapkitly.com/</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://zapkitly.com/sitemap-html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zapkitly.com/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://zapkitly.com/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://zapkitly.com/privacy-policy</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://zapkitly.com/terms</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://zapkitly.com/disclaimer</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- E-Commerce Tools -->
+  <url><loc>https://zapkitly.com/tools/etsy-shopify-profit-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/amazon-fba-profit-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/image-background-remover</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/webp-avif-image-converter</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/ecommerce-product-image-resizer</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/bulk-image-watermarker</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/qr-code-barcode-generator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/shipping-box-dim-weight-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/etsy-seo-tag-title-analyzer</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/discount-bundle-pricing-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+
+  <!-- Finance Tools -->
+  <url><loc>https://zapkitly.com/tools/us-1099-freelance-tax-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/invoice-pdf-generator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/stripe-paypal-fee-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/roas-ad-spend-roi-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/saas-mrr-churn-ltv-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/business-break-even-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/loan-mortgage-amortization-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/compound-interest-investment-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/hourly-to-salary-paycheck-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/sales-tax-vat-gst-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/markup-vs-margin-calculator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+
+  <!-- PDF & Docs Tools -->
+  <url><loc>https://zapkitly.com/tools/bank-statement-to-csv</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/merge-pdf-files</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/split-pdf-pages</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/compress-pdf-size</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/image-to-pdf-converter</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/pdf-to-jpg-png-converter</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/rotate-reorder-pdf-pages</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/add-watermark-page-numbers-pdf</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/word-character-reading-time-counter</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/markdown-to-html-pdf-editor</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/text-diff-compare-checker</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/case-converter-text-cleaner</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/lorem-ipsum-dummy-data-generator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+
+  <!-- Developer Tools -->
+  <url><loc>https://zapkitly.com/tools/json-formatter-validator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/meta-tag-og-twitter-previewer</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/robots-txt-xml-sitemap-generator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/json-ld-schema-markup-generator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/regex-tester-cheat-sheet</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/jwt-token-decoder-inspector</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/base64-url-html-encoder-decoder</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/sql-html-css-code-formatter</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/uuid-password-api-key-generator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/unix-timestamp-timezone-converter</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+
+  <!-- Creator Tools -->
+  <url><loc>https://zapkitly.com/tools/pod-300-dpi-checker</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/image-color-palette-extractor</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/youtube-thumbnail-downloader-previewer</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/utm-campaign-url-builder</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/wcag-color-contrast-checker</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://zapkitly.com/tools/css-gradient-glassmorphism-generator</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+</urlset>
