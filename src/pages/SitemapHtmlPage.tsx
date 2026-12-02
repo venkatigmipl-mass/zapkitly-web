@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { Layers, ArrowRight, CheckCircle, Clock } from 'lucide-react';
 import { TOOLS_DIRECTORY, TOOL_CATEGORIES } from '../data/toolsDirectory';
 import { SEOHead } from '../components/SEOHead';
-import { AdSlot } from '../components/AdSlot';
+import { AdSlot, SHOW_ADS } from '../components/AdSlot';
 
 export function SitemapHtmlPage() {
   return (
@@ -13,9 +13,11 @@ export function SitemapHtmlPage() {
         path="/sitemap-html"
       />
 
-      <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6">
-        <AdSlot variant="leaderboard" slotId="sitemap-top-leaderboard" />
-      </div>
+      {SHOW_ADS && (
+        <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6">
+          <AdSlot variant="leaderboard" slotId="sitemap-top-leaderboard" />
+        </div>
+      )}
 
       <div className="mx-auto max-w-6xl px-4 pt-10 sm:px-6">
         <div className="border-b border-slate-200 pb-6 dark:border-slate-800">

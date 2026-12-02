@@ -18,7 +18,7 @@ import {
   type ToolCategory,
 } from '../data/toolsDirectory';
 import { SEOHead } from '../components/SEOHead';
-import { AdSlot } from '../components/AdSlot';
+import { AdSlot, SHOW_ADS } from '../components/AdSlot';
 import { filterToolsFuzzy } from '../utils/fuzzySearch';
 
 const FEATURED_FLAGSHIP_SLUGS = new Set([
@@ -60,10 +60,11 @@ export function HomePage() {
         path="/"
       />
 
-      {/* Top Leaderboard Ad Slot */}
-      <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6">
-        <AdSlot variant="leaderboard" slotId="home-top-leaderboard" />
-      </div>
+      {SHOW_ADS && (
+        <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6">
+          <AdSlot variant="leaderboard" slotId="home-top-leaderboard" />
+        </div>
+      )}
 
       {/* Hero Section */}
       <section className="relative overflow-hidden py-16 sm:py-24">
@@ -173,10 +174,11 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* AdSense Display Slot */}
-      <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6">
-        <AdSlot variant="leaderboard" slotId="home-mid-leaderboard" />
-      </div>
+      {SHOW_ADS && (
+        <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6">
+          <AdSlot variant="leaderboard" slotId="home-mid-leaderboard" />
+        </div>
+      )}
 
       {/* 50-Tool Ecosystem Directory */}
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">

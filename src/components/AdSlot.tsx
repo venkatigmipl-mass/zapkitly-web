@@ -1,3 +1,5 @@
+export const SHOW_ADS = false;
+
 interface AdSlotProps {
   variant: 'leaderboard' | 'rectangle';
   slotId: string;
@@ -9,6 +11,9 @@ interface AdSlotProps {
  * Strictly labeled "Advertisement" with explicit minimum dimensions.
  */
 export function AdSlot({ variant, slotId, className = '' }: AdSlotProps) {
+  if (!SHOW_ADS) {
+    return null;
+  }
   const dimensions =
     variant === 'leaderboard'
       ? 'min-h-[90px] h-[90px] w-full'

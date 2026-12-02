@@ -5,7 +5,7 @@ import { FLAGSHIP_GUIDES, NEW_FLAGSHIP_GUIDES, FINANCE_FLAGSHIP_GUIDES } from '.
 import { PDF_FLAGSHIP_GUIDES } from '../data/pdfSeoGuides';
 import { DEV_CREATOR_FLAGSHIP_GUIDES } from '../data/devCreatorSeoGuides';
 import { SEOHead } from '../components/SEOHead';
-import { AdSlot } from '../components/AdSlot';
+import { AdSlot, SHOW_ADS } from '../components/AdSlot';
 import { ToolSeoSection } from '../components/ToolSeoSection';
 
 import { EtsyShopifyProfitTool } from '../tools/EtsyShopifyProfitTool';
@@ -128,10 +128,11 @@ export function ToolPage() {
         />
       )}
 
-      {/* AdSense Top Leaderboard Ad Slot (0.00 CLS) */}
-      <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6">
-        <AdSlot variant="leaderboard" slotId={`top-leaderboard-${tool.slug}`} />
-      </div>
+      {SHOW_ADS && (
+        <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6">
+          <AdSlot variant="leaderboard" slotId={`top-leaderboard-${tool.slug}`} />
+        </div>
+      )}
 
       <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6">
         {/* Breadcrumb & Header */}
@@ -236,10 +237,11 @@ export function ToolPage() {
           {tool.slug === 'lorem-ipsum-dummy-data-generator' && <LoremDataGenTool />}
         </div>
 
-        {/* In-content AdSense Display Slot */}
-        <div className="my-10">
-          <AdSlot variant="leaderboard" slotId={`in-content-${tool.slug}`} />
-        </div>
+        {SHOW_ADS && (
+          <div className="my-10">
+            <AdSlot variant="leaderboard" slotId={`in-content-${tool.slug}`} />
+          </div>
+        )}
 
         {/* Authoritative SEO Guide, How-To, FAQs, and Related Tools */}
         {guide && <ToolSeoSection guide={guide} relatedTools={relatedTools} />}
