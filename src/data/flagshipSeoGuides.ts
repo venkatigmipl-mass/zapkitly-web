@@ -704,33 +704,44 @@ export const FINANCE_FLAGSHIP_GUIDES: Record<string, FlagshipGuideData> = {
   },
   'loan-mortgage-amortization-calculator': {
     slug: 'loan-mortgage-amortization-calculator',
-    seoTitle: 'US Loan, SBA Business Loan & Mortgage Amortization Schedule | ZapKitly',
-    seoDescription: 'Calculate monthly loan payments, total interest, amortization schedules, and extra payment savings with downloadable CSV.',
-    formulaHeading: 'Mortgage & Loan Amortization Formula',
+    seoTitle: 'SBA 504 Loan Calculator & Amortization Schedule (2026 Rates) | ZapKitly',
+    seoDescription: 'Calculate monthly payments, CDC debenture rates, down payment, and full SBA 504 loan amortization schedule for commercial real estate and equipment financing.',
+    formulaHeading: 'SBA 504 Loan & Amortization Formula',
     formulaLines: [
+      'Project Structure: 50% Bank First Mortgage + 40% CDC Debenture Loan + 10% Borrower Down Payment',
       'Monthly Interest Rate (r) = Annual Rate % ÷ 12 ÷ 100',
-      'Total Payment Months (n) = Loan Term in Years × 12',
       'Monthly Payment (M) = P × [r(1+r)^n] ÷ [(1+r)^n − 1]',
-      'Monthly Interest = Remaining Principal Balance × r',
-      'Monthly Principal = Monthly Payment − Monthly Interest',
+      'Amortization Schedule: Tracks monthly principal reduction vs interest over 10 to 25 year terms',
     ],
     howToSteps: [
-      'Enter your loan principal amount, annual interest rate percentage, and loan term in years.',
+      'Enter your total project cost or loan principal amount, annual interest rate percentage, and loan term in years.',
       'Review your exact monthly principal and interest payment.',
       'Examine the amortization schedule table breaking down interest vs principal over time.',
-      'Download the complete amortization schedule as a CSV file for spreadsheet analysis.',
+      'Download the complete amortization schedule as a CSV file for business planning.',
     ],
     guideParagraphs: [
-      'Whether securing an SBA small business loan, equipment financing, or a residential mortgage, understanding the amortization schedule reveals how much interest you pay over the life of the loan. In early loan years, the vast majority of your monthly payment goes toward interest rather than principal reduction.',
-      'ZapKitly generates a complete amortization schedule instantly in your browser, allowing you to evaluate loan terms and interest totals without downloading bloated software or spreadsheets.',
-      'Export schedule data to CSV for financial modeling.',
-      'All calculations run securely offline.',
+      'When small business owners and commercial real estate investors finance long-term fixed assets—such as warehouses, manufacturing facilities, or heavy machinery—structured financing programs like the SBA 504 loan offer below-market fixed interest rates and low 10% down payments.',
+      'The SBA 504 financing structure uniquely combines 50% from a conventional commercial lender (first mortgage), 40% from a Certified Development Company (CDC) backed by a guaranteed debenture (second mortgage), and 10% from the borrower.',
+      'ZapKitly generates a complete amortization schedule instantly in your browser, allowing you to model monthly payments, total interest over 10 or 20 years, and export CSV schedules without downloading spreadsheets.',
+      'All calculations run securely offline with zero data transmission.',
     ],
     faqs: [
-      { question: 'What is loan amortization?', answer: 'Amortization is the process of spreading out a loan into fixed regular payments over time, consisting of principal and interest.' },
-      { question: 'Why is early interest so high?', answer: 'Interest is calculated on the remaining principal balance, which is highest at the beginning of the loan.' },
-      { question: 'Can I export the amortization schedule?', answer: 'Yes, one-click CSV export is available.' },
-      { question: 'Are loan figures saved?', answer: 'Yes, in your device LocalHistory.' },
+      {
+        question: 'How is an SBA 504 Loan Amortization Schedule calculated (50% bank first mortgage, 40% CDC debenture loan, and 10% borrower down payment)?',
+        answer: 'An SBA 504 project is structured into three parts: a conventional bank provides a 50% first mortgage at market rates, a Certified Development Company (CDC) provides a 40% second mortgage debenture loan with a fixed below-market interest rate, and the borrower provides a 10% down payment (or 15%–20% for special-purpose properties). The amortization schedule calculates monthly payments separately or combined across these tranches over 10, 20, or 25 years.'
+      },
+      {
+        question: 'What can SBA 504 loan funds be used for and how do fixed CDC interest rates work?',
+        answer: 'SBA 504 loans are strictly designated for fixed assets that promote business growth and job creation, including purchasing existing buildings, land acquisition, constructing new facilities, and acquiring long-term machinery or equipment. The 40% CDC debenture interest rate is pegged to current market yields on 10-year or 20-year US Treasury bonds at the time of sale and remains fixed for the entire life of the loan.'
+      },
+      {
+        question: 'What is loan amortization?',
+        answer: 'Amortization is the process of spreading out a loan into fixed regular payments over time, consisting of principal and interest.'
+      },
+      {
+        question: 'Can I export the amortization schedule to CSV?',
+        answer: 'Yes, one-click CSV export is available for spreadsheet financial modeling.'
+      },
     ],
   },
   'compound-interest-investment-calculator': {
@@ -763,31 +774,44 @@ export const FINANCE_FLAGSHIP_GUIDES: Record<string, FlagshipGuideData> = {
   },
   'hourly-to-salary-paycheck-calculator': {
     slug: 'hourly-to-salary-paycheck-calculator',
-    seoTitle: 'US Hourly Wage to Annual Salary & Take-Home Pay Estimator | ZapKitly',
-    seoDescription: 'Convert hourly wages into weekly, bi-weekly, monthly, and annual gross and estimated net pay after taxes.',
-    formulaHeading: 'Hourly to Salary & Net Pay Formulas',
+    seoTitle: 'Hourly to Annual Wage Conversion Calculator (Yearly & Monthly Pay) | ZapKitly',
+    seoDescription: 'Convert hourly pay to annual income, monthly salary, and weekly wages instantly. Free hourly wages and yearly salary conversion calculator with overtime & tax estimates.',
+    formulaHeading: 'Hourly to Annual Salary & Take-Home Formulas',
     formulaLines: [
-      'Gross Annual Salary = Hourly Wage × Hours Worked Per Week × Weeks Worked Per Year (typically 52)',
-      'Gross Bi-Weekly Pay = Gross Annual Salary ÷ 26',
-      'Estimated Net Take-Home Pay = Gross Pay × (1 − Estimated Tax Rate %)',
+      'Gross Annual Income = Hourly Rate × Hours Worked Per Week × 52 Weeks',
+      'Gross Monthly Salary = Gross Annual Income ÷ 12',
+      'Gross Bi-Weekly Pay = Gross Annual Income ÷ 26',
+      'Estimated Net Take-Home Pay = Gross Pay × (1 − Estimated Tax Withholding %)',
     ],
     howToSteps: [
-      'Enter your hourly wage rate.',
+      'Enter your hourly wage rate (e.g., $35.00/hr).',
       'Input your typical hours worked per week and working weeks per year.',
-      'Set your estimated combined tax withholding percentage (Federal + State + FICA).',
-      'Instantly see your weekly, bi-weekly, monthly, and annual gross and net take-home pay.',
+      'Set your estimated combined tax withholding percentage (Federal, State, and FICA).',
+      'Instantly see your weekly, bi-weekly, monthly, and annual gross income alongside net take-home pay.',
     ],
     guideParagraphs: [
-      'Converting an hourly wage into an annual salary equivalent is essential when evaluating job offers, freelancing contracts, or transitioning to full-time employment. However, gross salary is never what hits your bank account.',
-      'ZapKitly calculates your gross earnings across weekly, bi-weekly, and annual schedules while factoring in estimated tax withholdings to reveal your true net take-home pay.',
-      'Make informed career and budgeting decisions in seconds.',
-      'All calculations run locally in your browser.',
+      'Converting an hourly wage into an annual salary equivalent is essential when evaluating job offers, freelancing contracts, or transitioning between W-2 employment and contract work. However, gross salary figures do not reflect what actually hits your bank account after taxes and deductions.',
+      'ZapKitly calculates your gross earnings across weekly, bi-weekly, monthly, and annual pay schedules while incorporating custom tax withholdings to reveal your true net take-home pay.',
+      'Evaluate overtime impact, paid time off, and annual earning potential instantly.',
+      'All calculations run 100% locally in your browser with complete privacy.',
     ],
     faqs: [
-      { question: 'How many work hours are in a standard annual salary?', answer: 'A standard full-time US work year consists of 2,080 hours (40 hours per week × 52 weeks).' },
-      { question: 'How is bi-weekly pay calculated from annual salary?', answer: 'Annual salary is divided by 26 pay periods per year.' },
-      { question: 'What tax rate should I enter?', answer: 'Depending on your state and income bracket, effective tax rates typically range from 15% to 35%.' },
-      { question: 'Is my salary data private?', answer: 'Yes, processed entirely in your browser.' },
+      {
+        question: 'How do you convert hourly wage to annual income (Hourly Rate × Hours per Week × 52 Weeks)?',
+        answer: 'To convert an hourly wage to an annual salary, multiply your hourly pay rate by the number of hours you work per week, and then multiply that weekly total by 52 weeks in a standard calendar year (e.g., $30/hr × 40 hrs/wk × 52 wks = $62,400 gross annual income).'
+      },
+      {
+        question: 'How do paid time off (PTO), overtime hours, and bi-weekly pay periods affect yearly salary calculations?',
+        answer: 'Working overtime hours at 1.5x regular pay boosts your annual earnings significantly, whereas taking unpaid vacation days or holidays without PTO reduces your actual annual gross income. Bi-weekly payroll divides your annual salary across 26 pay periods per year, whereas semi-monthly pay periods result in 24 paychecks.'
+      },
+      {
+        question: 'What is a standard full-time work year in hours?',
+        answer: 'A standard full-time US work schedule consists of 40 hours per week across 52 weeks, totaling 2,080 working hours per year.'
+      },
+      {
+        question: 'Is my wage and tax data private?',
+        answer: 'Yes, all figures are processed entirely inside your browser memory with zero server storage.'
+      },
     ],
   },
   'sales-tax-vat-gst-calculator': {

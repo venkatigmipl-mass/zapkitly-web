@@ -144,17 +144,17 @@ export const DEV_CREATOR_FLAGSHIP_GUIDES: Record<string, FlagshipGuideData> = {
 
   'json-ld-schema-markup-generator': {
     slug: 'json-ld-schema-markup-generator',
-    seoTitle: 'Google Rich Snippets JSON-LD Schema Generator | ZapKitly',
+    seoTitle: 'Free Rich Snippets Generator & JSON-LD Schema Markup Tool | ZapKitly',
     seoDescription:
-      'Generate valid Schema.org JSON-LD structured data for FAQPage, SoftwareApplication, Product, and LocalBusiness rich search results.',
+      'Generate valid Google Rich Snippets and JSON-LD schema markup (FAQ, Article, Product, Local Business) in seconds. Free online structured data generator for higher search CTR.',
     formulaHeading: 'Schema.org JSON-LD Graph Specification',
     formulaLines: [
       'Context: "@context": "https://schema.org"',
-      'Supported Types: FAQPage, SoftwareApplication, Product, LocalBusiness',
+      'Supported Types: FAQPage, Article, Product, LocalBusiness',
       'Embedding: <script type="application/ld+json">{...}</script> inside page <head> or <body>',
     ],
     howToSteps: [
-      'Select the Schema.org entity type that matches your page: FAQPage, SoftwareApplication, Product, or LocalBusiness.',
+      'Select the Schema.org entity type that matches your page: FAQPage, Article, Product, or LocalBusiness.',
       'Customize the Entity Name, Description, and Canonical URL fields.',
       'Inspect the live-formatted JSON-LD object inside the preview panel.',
       'Click "Copy Schema Tag" and embed the <script type="application/ld+json"> snippet on your webpage.',
@@ -162,24 +162,24 @@ export const DEV_CREATOR_FLAGSHIP_GUIDES: Record<string, FlagshipGuideData> = {
     guideParagraphs: [
       'Structured data written in JSON-LD (JavaScript Object Notation for Linked Data) is Google’s preferred way to understand what a webpage actually represents—whether it is a free browser utility, a physical e-commerce product with pricing and stock status, a local storefront with an address, or an authoritative FAQ section.',
       'Adding clean JSON-LD markup unlocks eligibility for Rich Results in Google Search, helps AI answer engines extract accurate entity facts, and eliminates guesswork when bots crawl single-page JavaScript applications. Hand-writing nested JSON-LD arrays frequently introduces missing commas or invalid @type properties.',
-      'ZapKitly generates cleanly indented, specification-compliant JSON-LD script blocks across four high-impact schemas: FAQPage, SoftwareApplication, Product, and LocalBusiness. Switching entity types updates required nested objects (like Offer priceCurrency or PostalAddress) automatically.',
+      'ZapKitly generates cleanly indented, specification-compliant JSON-LD script blocks across high-impact schemas: FAQPage, Article, Product, and LocalBusiness. Switching entity types updates required nested objects automatically.',
       'Every snippet is ready to paste directly into HTML templates or React SEO components with zero backend dependencies.',
     ],
     faqs: [
       {
+        question: 'What is a Rich Snippets Generator and how does JSON-LD schema markup improve Google Search CTR?',
+        answer:
+          'A Rich Snippets Generator is an online tool that creates structured data code (JSON-LD) which helps search engines understand your webpage content. Implementing schema markup enables rich search results—such as star ratings, product prices, FAQ dropdowns, and business hours—making your listing stand out and significantly increasing your click-through rate (CTR) on Google Search.',
+      },
+      {
+        question: 'Which schema types are supported (FAQ, Article, Product, Local Business) and how do I test them in Google Rich Results Test?',
+        answer:
+          'ZapKitly supports popular schema types including FAQPage, Article, Product, and LocalBusiness. Once you generate and copy your JSON-LD script tag, you can validate it instantly using the official Google Rich Results Test or Schema.org Validator to ensure zero syntax or missing-property warnings.',
+      },
+      {
         question: 'Why does Google recommend JSON-LD over Microdata?',
         answer:
           'JSON-LD separates structured data cleanly into a single <script> block without cluttering HTML markup tags, making it far easier to maintain and validate.',
-      },
-      {
-        question: 'Can a single page include multiple Schema types?',
-        answer:
-          'Yes. You can include multiple <script type="application/ld+json"> blocks or combine them under a single @graph array, such as SoftwareApplication + FAQPage.',
-      },
-      {
-        question: 'How do I test my JSON-LD markup after deploying?',
-        answer:
-          'Paste your live URL or copied code snippet into Google Rich Results Test or Schema.org Validator to confirm zero syntax or missing-field warnings.',
       },
       {
         question: 'Does ZapKitly validate JSON formatting automatically?',
