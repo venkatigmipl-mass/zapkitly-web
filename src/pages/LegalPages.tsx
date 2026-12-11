@@ -1,13 +1,12 @@
 import { Link } from 'react-router-dom';
 import { SEOHead } from '../components/SEOHead';
-import { AdSlot } from '../components/AdSlot';
 
 export function AboutPage() {
   return (
     <div className="min-h-screen bg-slate-50 pb-20 dark:bg-slate-950">
       <SEOHead
-        title="About ZapKitly — Fast, Private Browser Utilities"
-        description="Learn about ZapKitly's engineering commitment to 100/100 Core Web Vitals performance, zero server-side storage, and client-side privacy."
+        title="About ZapKitly — Private Browser Utilities & Creators"
+        description="Learn about ZapKitly's engineering commitment to 100/100 Core Web Vitals performance, zero server-side storage, and complete client-side data privacy."
         path="/about"
       />
       <div className="mx-auto max-w-4xl px-4 pt-12 sm:px-6">
@@ -39,8 +38,8 @@ export function ContactPage() {
   return (
     <div className="min-h-screen bg-slate-50 pb-20 dark:bg-slate-950">
       <SEOHead
-        title="Contact & Support | ZapKitly"
-        description="Get in touch with the ZapKitly engineering team for feedback, feature requests, or enterprise tool licensing."
+        title="Contact & Support | ZapKitly Browser Utility Suite"
+        description="Get in touch with the ZapKitly engineering team for feedback, feature requests, custom tool solutions, or enterprise browser utility licensing assistance."
         path="/contact"
       />
       <div className="mx-auto max-w-4xl px-4 pt-12 sm:px-6">
@@ -66,8 +65,8 @@ export function PrivacyPolicyPage() {
   return (
     <div className="min-h-screen bg-slate-50 pb-20 dark:bg-slate-950">
       <SEOHead
-        title="Privacy Policy (GDPR & CCPA Compliant) | ZapKitly"
-        description="Read ZapKitly's privacy policy. We process calculations 100% locally in your browser with zero server data collection."
+        title="Privacy Policy & GDPR/CCPA Compliance | ZapKitly"
+        description="Read ZapKitly's privacy policy. We process calculations 100% locally in your browser with zero remote server data logging or user data tracking."
         path="/privacy-policy"
       />
       <div className="mx-auto max-w-4xl px-4 pt-12 sm:px-6">
@@ -113,8 +112,8 @@ export function TermsPage() {
   return (
     <div className="min-h-screen bg-slate-50 pb-20 dark:bg-slate-950">
       <SEOHead
-        title="Terms of Service | ZapKitly"
-        description="Review ZapKitly's terms of service for browser-based utility tools and calculators."
+        title="Terms of Service & User Agreement | ZapKitly Tools"
+        description="Review ZapKitly's terms of service and acceptable use agreement for our collection of 50+ client-side browser utility tools and financial calculators."
         path="/terms"
       />
       <div className="mx-auto max-w-4xl px-4 pt-12 sm:px-6">
@@ -141,8 +140,8 @@ export function DisclaimerPage() {
   return (
     <div className="min-h-screen bg-slate-50 pb-20 dark:bg-slate-950">
       <SEOHead
-        title="Financial & Tax Disclaimer | ZapKitly"
-        description="ZapKitly provides educational estimates for e-commerce profits, taxes, and technical formatting. Review our full legal disclaimer."
+        title="Financial & Tax Disclaimer & Notices Hub | ZapKitly"
+        description="ZapKitly provides educational estimates for e-commerce profits, taxes, and technical formatting. Review our full legal and financial disclaimer notice."
         path="/disclaimer"
       />
       <div className="mx-auto max-w-4xl px-4 pt-12 sm:px-6">

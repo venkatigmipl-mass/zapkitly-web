@@ -55,8 +55,8 @@ export function HomePage() {
   return (
     <div className="min-h-screen bg-slate-50 pb-20 dark:bg-slate-950">
       <SEOHead
-        title="ZapKitly — Fast, Private Client-Side Tools for Creators & Founders"
-        description="Enterprise-grade, zero-latency browser utilities for Etsy/Shopify margins, US 1099 freelance taxes, POD 300 DPI checks, bank statement CSV conversion, and JSON formatting."
+        title="ZapKitly — Fast Privacy-First Tools & Calculators"
+        description="Enterprise-grade browser utilities for Etsy margins, US 1099 taxes, POD DPI checks, CSV conversion, and JSON formatting with zero server logging."
         path="/"
       />
 

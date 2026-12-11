@@ -8,8 +8,8 @@ export function SitemapHtmlPage() {
   return (
     <div className="min-h-screen bg-slate-50 pb-20 dark:bg-slate-950">
       <SEOHead
-        title="HTML Sitemap & Tool Index Hub | ZapKitly"
-        description="Browse all 50 enterprise-grade utilities on ZapKitly organized by E-Commerce, Finance, PDF & Docs, Developer, and Creator categories."
+        title="HTML Sitemap & Complete Tool Index Hub | ZapKitly"
+        description="Browse all 50 enterprise-grade utilities on ZapKitly organized by E-Commerce, Finance, PDF & Docs, Developer, and Creator tool category hubs."
         path="/sitemap-html"
       />
 
